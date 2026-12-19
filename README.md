@@ -62,8 +62,22 @@ Gunicorn + Flask Application
    v
 PostgreSQL Database
 
-Monitoring:
-EC2 --> CloudWatch --> CloudWatch Alarm -->
+Monitoring and Alerting:
+
+Amazon EC2
+   |
+   v
+Amazon CloudWatch
+   |
+   v
+CloudWatch Alarm
+   |
+   v
+Amazon SNS
+   |
+   v
+Email Notification
+```
 
 ## ⚙️ CI/CD Pipeline
 
