@@ -222,22 +222,56 @@ Amazon SNS is integrated with CloudWatch to deliver email notifications.
 
 This provides basic infrastructure monitoring and email-based alerting.
 
+
 ## 📸 Project Screenshots
 
-The following screenshots demonstrate the application, deployment pipeline, infrastructure, and monitoring setup.
+### Application
 
-<!-- Add screenshots from your docs/images folder here -->
+**Application Homepage**
 
-| Screenshot | Description |
-|---|---|
-| Application Homepage | Live URL Shortener interface |
-| URL Generation | Successfully generated shortened URL |
-| GitHub Actions | Successful CI/CD workflow |
-| Amazon ECR | Docker images stored in ECR |
-| EC2 Health | Instance running with status checks passed |
-| Terraform | Infrastructure outputs and plan validation |
-| CloudWatch | EC2 monitoring dashboard |
-| SNS | Email notification test |
+![Linkly Application Homepage](docs/images/application-home.jpg)
+
+**Generated Short URL**
+
+![Linkly URL Generation](docs/images/url-generation.jpg)
+
+### CI/CD Pipeline
+
+**Latest Successful GitHub Actions Workflow**
+
+![GitHub Actions Latest Run](docs/images/github-actions-latest.jpg)
+
+**GitHub Actions Workflow History**
+
+![GitHub Actions History](docs/images/github-actions-history.jpg)
+
+### Infrastructure as Code – Terraform
+
+**Terraform Apply**
+
+![Terraform Apply](docs/images/terraform-apply.jpg)
+
+**Terraform Plan Validation**
+
+![Terraform Plan](docs/images/terraform-plan.jpg)
+
+**Terraform Outputs**
+
+![Terraform Outputs](docs/images/terraform-output.jpg)
+
+**Terraform Infrastructure Details**
+
+![Terraform Details](docs/images/terraform-details.jpg)
+
+### Monitoring – Amazon CloudWatch
+
+**CloudWatch Monitoring Dashboard**
+
+![CloudWatch Dashboard](docs/images/cloudwatch-dashboard.jpg)
+
+**CloudWatch Metrics**
+
+![CloudWatch Metrics](docs/images/cloudwatch-metrics.jpg)
 
 ## 📈 Project Results
 
